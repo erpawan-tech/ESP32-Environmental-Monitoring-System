@@ -86,3 +86,7 @@ analysis/analyze.py        summary statistics and charts
 data/sensor_data_clean.csv 8 days of 1-minute readings
 docs/                      dashboard photo and charts
 ```
+
+## License
+
+[MIT](LICENSE) (c) 2026 Pawan Singh.
